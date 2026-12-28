@@ -1,6 +1,6 @@
 // Package httplog is used to create wrappers around http.Handler's to gather
 // information about a request and its response.
-package httplog // import "vimagination.zapto.org/httplog"
+package httplog
 
 import (
 	"errors"
